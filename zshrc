@@ -106,3 +106,14 @@ source $ZSH/oh-my-zsh.sh
 
 autoload -U +X bashcompinit && bashcompinit && unfunction bashcompinit
 complete -o nospace -C /usr/local/bin/terraform terraform
+
+# export TERM=xterm-256color
+
+# Function to copy from dojo to local
+cpdj2l() {
+  scp -r "hacker@dojo:~/dojo/$1"  "$HOME/workshop/asudojo/$2"
+}
+
+cpl2dj() {
+  scp -r "$1" "hacker@dojo:~/scratch/$2"
+}

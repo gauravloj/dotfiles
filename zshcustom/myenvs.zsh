@@ -1,6 +1,8 @@
 HISTSIZE=2000
 export EDITOR="$(brew --prefix)/bin/nvim"
-set -o vi
+
+# Set vim keybindings for commandline
+# set -o vi
 
 export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
@@ -17,9 +19,12 @@ export PATH="$PATH:$HOME/.docker/bin"
 # Adding local bin to path
 export PATH="$PATH:$HOME/.bin"
 
-# Add all projects to CDPATH
-export CDPATH="$HOME/workshop/playground/:$HOME/Desktop/open-projects/"
-
 # Set default config directory
-export XDG_CONFIG_HOME="$HOME/workshop/dotfiles/config/"
+# export XDG_CONFIG_HOME="$HOME/Desktop/workshop/dotfiles/geerivana/config/"
 
+# Set dotnet path
+# export DOTNET_ROOT="$HOME/.bin/dotnet"
+# export PATH="$PATH:$DOTNET_ROOT"
+
+# Powershell path
+# export PSHOME="$HOME/.bin/powershell"

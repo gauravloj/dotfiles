@@ -1,3 +1,7 @@
+xman(){
+  open "x-man-page://$@"
+}
+
 space2dash() {
   autoload -U zmv
   zmv -v '*' '${f// /-}'

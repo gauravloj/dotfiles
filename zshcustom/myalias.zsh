@@ -1,10 +1,6 @@
 # Useful alias
 alias selia='alias | grep '
 alias ggpullr='git pull --rebase origin main'
-alias jupyter='pipenv run jupyter lab'
-alias pyrun='pipenv run'
-alias pyshell='pipenv shell'
-alias pvim='pipenv run nvim'
 alias rmrf='rm -rf'
 alias h='history'
 alias hs='history | grep'
@@ -15,9 +11,12 @@ alias top="top -stats pid,command,cpu,mem,ports,threads,username -n20"
 alias mansearch="man -K"
 alias say="say -v  Veena"
 alias wifi="networksetup -setairportpower en0"
-alias wificonfig="/System/Library/PrivateFrameworks/Apple80211.framework/Versions/Current/Resources/airport"
 alias findwifipass="sudo security find-generic-password -ga"
 alias python="python3"
+alias ls-service="lsof -iTCP -sTCP:LISTEN -P -n"
+
+# Remove apple quarantine attribute from new installer
+# xattr -d -r com.apple.quarantine .
 
 # -P acts like shred
 # alias rm='rm -P'
@@ -38,28 +37,9 @@ alias ghprnew="gh pr create --fill"  # create new pr from curr branch to main br
 alias ghprsquash="gh pr merge --squash" # merge active pull request for current branch
 
 
-# most used projects
-alias ahncd="cd $HOME/Desktop/open-projects/ahn_web"
-alias dotfilescd="cd $HOME/workshop/dotfiles"
-
-
 # alias homeaddr='echo "home address" | pbcopy'
 alias checkvancc="curl https://fanexpohq.com/fanexpovancouver/volunteer/ 2>&1 | grep -o 'Volunteer applications will be available in soon'"
 alias ping="ping -c 5"
-
-# chrome alias
-# alias chromtech='"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --profile-directory="Profile 13"'
-# alias chromvaa='"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --profile-directory="Profile 1"'
-# alias chromnaa='"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --profile-directory="Profile 5"'
-# alias chrommk='"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --profile-directory="Profile 7"'
-# alias chromitb='"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --profile-directory="Profile 14"'
-# alias chromsiv='"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --profile-directory="Profile 15"'
-# alias chrompoc='"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --profile-directory="Profile 17"'
-
-# Directory shorthand
-hash -d ahn="$HOME/Desktop/open-projects/ahn_web"
-hash -d dotfiles="$HOME/workshop/dotfiles"
-
 
 # set nvim command inside its terminal buffer
 if [ -n "$NVIM" ]; then

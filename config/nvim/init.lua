@@ -15,7 +15,6 @@ require("mihawk.config")
 require("mihawk.lazy")
 require("mihawk.autocommands")
 
-
 -- NOTE: any lua file stored in $XDG_CONFIG_HOME/plugin are sourced automatically by lazy.vim
 
 -- The line beneath this is called `modeline`. See `:help modeline`

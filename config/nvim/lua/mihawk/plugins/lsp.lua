@@ -73,6 +73,10 @@ return {
               group = vim.api.nvim_create_augroup('my.lsp', { clear = false }),
               buffer = event.buf,
               callback = function()
+                local ft = vim.bo.filetype
+                if ft == 'python' then
+                  return
+                end
                 vim.lsp.buf.format({ bufnr = event.buf, id = client.id, timeout_ms = 1000 })
               end,
             })
@@ -222,6 +226,7 @@ return {
           },
         } or {},
         virtual_text = {
+          enable = false,
           source = "if_many",
           spacing = 2,
           format = function(diagnostic)
@@ -254,7 +259,7 @@ return {
       --  - capabilities (table): Override fields in capabilities. Can be used to disable certain LSP features.
       --  - settings (table): Override the default settings passed when initializing the server.
       --        For example, to see the options for `lua_ls`, you could go to: https://luals.github.io/wiki/settings/
-      local servers = { 'pyright', 'lua_ls' }
+      local servers = { 'biome', 'pyright', 'lua_ls', 'ts_ls', 'rust_analyzer', 'clojure_lsp' }
 
 
       local ensure_installed = servers or {}
